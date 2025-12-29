@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>The Vision - Before vs After</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            width: 1280px;
+            height: 850px;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: #FFFFFF;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        .slide {
+            width: 1280px;
+            height: 850px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%);
+        }
+        
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 48px;
+            border-bottom: 1px solid #F1F5F9;
+        }
+        
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .logo-img { height: 32px; width: auto; }
+        
+        .page-indicator {
+            font-size: 13px;
+            font-weight: 500;
+            color: #94A3B8;
+        }
+        
+        .title-section {
+            padding: 20px 48px 12px;
+        }
+        
+        .page-title {
+            font-size: 36px;
+            font-weight: 800;
+            color: #1E293B;
+            letter-spacing: -0.03em;
+            margin-bottom: 6px;
+        }
+        
+        .title-underline {
+            width: 60px;
+            height: 3px;
+            background: #3341C7;
+            border-radius: 2px;
+        }
+        
+        .content {
+            flex: 1;
+            padding: 0 48px 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        
+        .vision-quote {
+            background: linear-gradient(135deg, rgba(51, 65, 199, 0.04) 0%, rgba(255, 107, 157, 0.02) 100%);
+            border-radius: 12px;
+            padding: 16px 24px;
+            border-left: 4px solid #3341C7;
+            position: relative;
+        }
+        
+        .vision-quote::before {
+            content: '"';
+            position: absolute;
+            top: 4px;
+            left: 10px;
+            font-size: 40px;
+            color: #3341C7;
+            opacity: 0.15;
+            font-family: Georgia, serif;
+            line-height: 1;
+        }
+        
+        .vision-text {
+            font-size: 18px;
+            font-weight: 600;
+            color: #3341C7;
+            font-style: italic;
+            line-height: 1.3;
+            padding-left: 16px;
+        }
+        
+        .comparison-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            flex: 1;
+        }
+        
+        .comparison-column {
+            border-radius: 16px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .before-column {
+            background: linear-gradient(180deg, rgba(255, 107, 157, 0.06) 0%, rgba(255, 107, 157, 0.02) 100%);
+            border: 1px solid rgba(255, 107, 157, 0.15);
+        }
+        
+        .after-column {
+            background: linear-gradient(180deg, rgba(51, 65, 199, 0.06) 0%, rgba(51, 65, 199, 0.02) 100%);
+            border: 1px solid rgba(51, 65, 199, 0.15);
+        }
+        
+        .column-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+        
+        .column-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+        }
+        
+        .before-icon {
+            background: rgba(255, 107, 157, 0.15);
+            color: #FF6B9D;
+        }
+        
+        .after-icon {
+            background: rgba(51, 65, 199, 0.15);
+            color: #3341C7;
+        }
+        
+        .column-title {
+            font-size: 22px;
+            font-weight: 700;
+            color: #1E293B;
+        }
+        
+        .comparison-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        
+        .comparison-item {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+            padding: 12px 14px;
+            background: #FFFFFF;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+        }
+        
+        .item-icon {
+            width: 32px;
+            height: 32px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 13px;
+            flex-shrink: 0;
+        }
+        
+        .item-icon-before {
+            background: rgba(255, 107, 157, 0.1);
+            color: #FF6B9D;
+        }
+        
+        .item-icon-after {
+            background: rgba(51, 65, 199, 0.1);
+            color: #3341C7;
+        }
+        
+        .item-text {
+            font-size: 14px;
+            color: #475569;
+            line-height: 1.3;
+        }
+        
+        .footer {
+            padding: 14px 48px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #F1F5F9;
+        }
+        
+        .footer-brand {
+            font-size: 12px;
+            font-weight: 500;
+            color: #94A3B8;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <header class="header">
+            <div class="brand">
+                <img src="FlyAkeed English Logo Dark Mode.png" alt="FlyAkeed" class="logo-img"/>
+            </div>
+            <span class="page-indicator">03 / 24</span>
+        </header>
+        
+        <div class="title-section">
+            <h1 class="page-title">The Vision</h1>
+            <div class="title-underline"></div>
+        </div>
+        
+        <div class="content">
+            <div class="vision-quote">
+                <p class="vision-text">Empowering our customers to integrate themselves, reducing onboarding from weeks to just 2 days.</p>
+            </div>
+            
+            <div class="comparison-grid">
+                <div class="comparison-column before-column">
+                    <div class="column-header">
+                        <div class="column-icon before-icon">
+                            <i class="fas fa-times-circle"></i>
+                        </div>
+                        <h2 class="column-title">Before</h2>
+                    </div>
+                    
+                    <div class="comparison-list">
+                        <div class="comparison-item">
+                            <div class="item-icon item-icon-before">
+                                <i class="fas fa-hourglass-half"></i>
+                            </div>
+                            <span class="item-text">Manual integration taking weeks</span>
+                        </div>
+                        <div class="comparison-item">
+                            <div class="item-icon item-icon-before">
+                                <i class="fas fa-exchange-alt"></i>
+                            </div>
+                            <span class="item-text">Repeated issues and back-and-forth</span>
+                        </div>
+                        <div class="comparison-item">
+                            <div class="item-icon item-icon-before">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <span class="item-text">Custom development for each client</span>
+                        </div>
+                        <div class="comparison-item">
+                            <div class="item-icon item-icon-before">
+                                <i class="fas fa-money-bill-wave"></i>
+                            </div>
+                            <span class="item-text">High onboarding costs</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="comparison-column after-column">
+                    <div class="column-header">
+                        <div class="column-icon after-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h2 class="column-title">After</h2>
+                    </div>
+                    
+                    <div class="comparison-list">
+                        <div class="comparison-item">
+                            <div class="item-icon item-icon-after">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <span class="item-text">Self-service integration in 2 days</span>
+                        </div>
+                        <div class="comparison-item">
+                            <div class="item-icon item-icon-after">
+                                <i class="fas fa-check-double"></i>
+                            </div>
+                            <span class="item-text">Battle-tested, reliable connections</span>
+                        </div>
+                        <div class="comparison-item">
+                            <div class="item-icon item-icon-after">
+                                <i class="fas fa-layer-group"></i>
+                            </div>
+                            <span class="item-text">Unified, standardized approach</span>
+                        </div>
+                        <div class="comparison-item">
+                            <div class="item-icon item-icon-after">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <span class="item-text">Automated, cost-effective process</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <footer class="footer">
+            <span class="footer-brand">FlyAkeed Open API</span>
+            <span class="page-indicator"></span>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>How It Works - Architecture</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            width: 1280px;
+            min-height: 850px;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: #FFFFFF;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        .slide {
+            width: 1280px;
+            min-height: 850px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%);
+        }
+        
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 64px;
+            border-bottom: 1px solid #F1F5F9;
+        }
+        
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .logo-img { height: 36px; width: auto; }
+        
+        .brand-name {
+            font-size: 16px;
+            font-weight: 700;
+            color: #3341C7;
+        }
+        
+        .page-indicator {
+            font-size: 13px;
+            font-weight: 500;
+            color: #94A3B8;
+        }
+        
+        .title-section {
+            padding: 32px 64px 20px;
+        }
+        
+        .page-title {
+            font-size: 42px;
+            font-weight: 800;
+            color: #1E293B;
+            letter-spacing: -0.03em;
+            margin-bottom: 8px;
+        }
+        
+        .title-underline {
+            width: 80px;
+            height: 4px;
+            background: #3341C7;
+            border-radius: 2px;
+        }
+        
+        .content {
+            flex: 1;
+            padding: 0 64px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .architecture-diagram {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 32px;
+            width: 100%;
+        }
+        
+        .arch-column {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            align-items: center;
+        }
+        
+        .column-title {
+            font-size: 14px;
+            font-weight: 700;
+            color: #64748B;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 8px;
+        }
+        
+        .system-box {
+            background: #FFFFFF;
+            border-radius: 14px;
+            padding: 20px 28px;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            min-width: 220px;
+            border: 2px solid #F1F5F9;
+        }
+        
+        .system-icon {
+            height: 40px;
+            width: auto;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+        }
+        
+        .icon-purple { background: rgba(113, 75, 103, 0.1); color: #714B67; }
+        .icon-red { background: rgba(248, 0, 0, 0.1); color: #F80000; }
+        .icon-teal { background: rgba(0, 191, 165, 0.1); color: #00BFA5; }
+        .icon-blue { background: rgba(51, 65, 199, 0.1); color: #3341C7; }
+        
+        .system-name {
+            font-size: 15px;
+            font-weight: 600;
+            color: #1E293B;
+        }
+        
+        .connector {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .connector-line {
+            width: 60px;
+            height: 3px;
+            background: linear-gradient(90deg, #E2E8F0, #3341C7);
+            border-radius: 2px;
+        }
+        
+        .connector-arrow {
+            color: #3341C7;
+            font-size: 18px;
+        }
+        
+        .api-center {
+            background: linear-gradient(135deg, #3341C7 0%, #4B5AD9 100%);
+            border-radius: 24px;
+            padding: 36px;
+            color: #FFFFFF;
+            text-align: center;
+            box-shadow: 0 20px 50px rgba(51, 65, 199, 0.3);
+            min-width: 280px;
+        }
+        
+        .api-icon {
+            width: 72px;
+            height: 72px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            margin: 0 auto 20px;
+        }
+        
+        .api-title {
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+        
+        .api-features {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        
+        .api-feature {
+            font-size: 13px;
+            opacity: 0.9;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            justify-content: center;
+        }
+        
+        .api-feature i {
+            font-size: 10px;
+        }
+        
+        .platform-box {
+            background: linear-gradient(135deg, #FF6B9D 0%, #FF8FB3 100%);
+            border-radius: 16px;
+            padding: 24px 32px;
+            color: #FFFFFF;
+            text-align: center;
+            box-shadow: 0 12px 32px rgba(255, 107, 157, 0.3);
+        }
+        
+        .platform-title {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+        
+        .platform-services {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+        }
+        
+        .platform-service {
+            font-size: 12px;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 6px 12px;
+            border-radius: 20px;
+        }
+        
+        .footer {
+            padding: 20px 64px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #F1F5F9;
+        }
+        
+        .footer-brand {
+            font-size: 13px;
+            font-weight: 500;
+            color: #94A3B8;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <header class="header">
+            <div class="brand">
+                <img src="FlyAkeed English Logo Dark Mode.png" alt="FlyAkeed" class="logo-img"/>
+                    
+                    
+                
+                
+            </div>
+            <span class="page-indicator">08 / 24</span>
+        </header>
+        
+        <div class="title-section">
+            <h1 class="page-title">How It Works</h1>
+            <div class="title-underline"></div>
+        </div>
+        
+        <div class="content">
+            <div class="architecture-diagram">
+                <div class="arch-column">
+                    <span class="column-title">Customer's ERP System</span>
+                    <div class="system-box">
+                        <div class="system-icon icon-purple"><i class="fas fa-cube"></i></div>
+                        <span class="system-name">Odoo</span>
+                    </div>
+                    <div class="system-box">
+                        <div class="system-icon icon-red"><i class="fas fa-database"></i></div>
+                        <span class="system-name">Oracle</span>
+                    </div>
+                    <div class="system-box">
+                        <div class="system-icon icon-teal"><i class="fas fa-users-cog"></i></div>
+                        <span class="system-name">Jisr</span>
+                    </div>
+                    <div class="system-box">
+                        <div class="system-icon icon-blue"><i class="fas fa-code"></i></div>
+                        <span class="system-name">Custom</span>
+                    </div>
+                </div>
+                
+                <div class="connector">
+                    <div class="connector-line"></div>
+                    <i class="fas fa-chevron-right connector-arrow"></i>
+                </div>
+                
+                <div class="api-center">
+                    <div class="api-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <h3 class="api-title">FlyAkeed Open API</h3>
+                    <div class="api-features">
+                        <span class="api-feature"><i class="fas fa-check"></i> Authentication</span>
+                        <span class="api-feature"><i class="fas fa-check"></i> Rate Limiting</span>
+                        <span class="api-feature"><i class="fas fa-check"></i> Subscription</span>
+                    </div>
+                </div>
+                
+                <div class="connector">
+                    <div class="connector-line"></div>
+                    <i class="fas fa-chevron-right connector-arrow"></i>
+                </div>
+                
+                <div class="arch-column">
+                    <span class="column-title">FlyAkeed Platform</span>
+                    <div class="platform-box">
+                        <h4 class="platform-title">FlyAkeed Platform</h4>
+                        <div class="platform-services">
+                            <span class="platform-service">Flights</span>
+                            <span class="platform-service">Onboarding</span>
+                            <span class="platform-service">Policies</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <footer class="footer">
+            <span class="footer-brand">FlyAkeed Open API</span>
+            <span class="page-indicator"></span>
+        </footer>
+    </div>
+</body>
+</html>

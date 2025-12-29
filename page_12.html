@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Revenue Opportunities</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            width: 1280px;
+            min-height: 850px;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: #FFFFFF;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        .slide {
+            width: 1280px;
+            min-height: 850px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%);
+        }
+        
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 64px;
+            border-bottom: 1px solid #F1F5F9;
+        }
+        
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .logo-img { height: 36px; width: auto; }
+        
+        .brand-name {
+            font-size: 16px;
+            font-weight: 700;
+            color: #3341C7;
+        }
+        
+        .page-indicator {
+            font-size: 13px;
+            font-weight: 500;
+            color: #94A3B8;
+        }
+        
+        .title-section {
+            padding: 32px 64px 20px;
+        }
+        
+        .page-title {
+            font-size: 42px;
+            font-weight: 800;
+            color: #1E293B;
+            letter-spacing: -0.03em;
+            margin-bottom: 8px;
+        }
+        
+        .title-underline {
+            width: 80px;
+            height: 4px;
+            background: #3341C7;
+            border-radius: 2px;
+        }
+        
+        .content {
+            flex: 1;
+            padding: 0 64px 24px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+        
+        .opportunity-card {
+            background: #FFFFFF;
+            border-radius: 20px;
+            padding: 32px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .opportunity-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 16px 40px rgba(51, 65, 199, 0.12);
+        }
+        
+        .opportunity-number {
+            font-size: 48px;
+            font-weight: 800;
+            color: #3341C7;
+            opacity: 0.15;
+            line-height: 1;
+            margin-bottom: 16px;
+        }
+        
+        .opportunity-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+        
+        .card-1 .opportunity-icon { background: rgba(51, 65, 199, 0.1); color: #3341C7; }
+        .card-2 .opportunity-icon { background: rgba(255, 107, 157, 0.1); color: #FF6B9D; }
+        .card-3 .opportunity-icon { background: rgba(16, 185, 129, 0.1); color: #10B981; }
+        
+        .opportunity-title {
+            font-size: 22px;
+            font-weight: 700;
+            color: #1E293B;
+            margin-bottom: 16px;
+        }
+        
+        .opportunity-items {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            flex: 1;
+        }
+        
+        .opportunity-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            padding: 12px;
+            background: #F8FAFC;
+            border-radius: 10px;
+        }
+        
+        .item-bullet {
+            width: 24px;
+            height: 24px;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            flex-shrink: 0;
+        }
+        
+        .card-1 .item-bullet { background: rgba(51, 65, 199, 0.1); color: #3341C7; }
+        .card-2 .item-bullet { background: rgba(255, 107, 157, 0.1); color: #FF6B9D; }
+        .card-3 .item-bullet { background: rgba(16, 185, 129, 0.1); color: #10B981; }
+        
+        .item-text {
+            font-size: 14px;
+            color: #475569;
+            line-height: 1.4;
+        }
+        
+        .footer {
+            padding: 20px 64px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #F1F5F9;
+        }
+        
+        .footer-brand {
+            font-size: 13px;
+            font-weight: 500;
+            color: #94A3B8;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <header class="header">
+            <div class="brand">
+                <img src="FlyAkeed English Logo Dark Mode.png" alt="FlyAkeed" class="logo-img"/>
+                    
+                    
+                
+                
+            </div>
+            <span class="page-indicator">12 / 24</span>
+        </header>
+        
+        <div class="title-section">
+            <h1 class="page-title">Revenue Opportunities</h1>
+            <div class="title-underline"></div>
+        </div>
+        
+        <div class="content">
+            <div class="opportunity-card card-1">
+                <span class="opportunity-number">01</span>
+                <div class="opportunity-icon">
+                    <i class="fas fa-layer-group"></i>
+                </div>
+                <h3 class="opportunity-title">Tiered Subscription Model</h3>
+                <div class="opportunity-items">
+                    <div class="opportunity-item">
+                        <div class="item-bullet"><i class="fas fa-check"></i></div>
+                        <span class="item-text"><strong>Basic:</strong> Limited features & usage</span>
+                    </div>
+                    <div class="opportunity-item">
+                        <div class="item-bullet"><i class="fas fa-check"></i></div>
+                        <span class="item-text"><strong>Professional:</strong> More employees & trips</span>
+                    </div>
+                    <div class="opportunity-item">
+                        <div class="item-bullet"><i class="fas fa-check"></i></div>
+                        <span class="item-text"><strong>Enterprise:</strong> Unlimited access</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="opportunity-card card-2">
+                <span class="opportunity-number">02</span>
+                <div class="opportunity-icon">
+                    <i class="fas fa-handshake"></i>
+                </div>
+                <h3 class="opportunity-title">Partnership Revenue</h3>
+                <div class="opportunity-items">
+                    <div class="opportunity-item">
+                        <div class="item-bullet"><i class="fas fa-check"></i></div>
+                        <span class="item-text">Odoo plugin marketplace</span>
+                    </div>
+                    <div class="opportunity-item">
+                        <div class="item-bullet"><i class="fas fa-check"></i></div>
+                        <span class="item-text">Oracle partner network</span>
+                    </div>
+                    <div class="opportunity-item">
+                        <div class="item-bullet"><i class="fas fa-check"></i></div>
+                        <span class="item-text">Jisr integration ecosystem</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="opportunity-card card-3">
+                <span class="opportunity-number">03</span>
+                <div class="opportunity-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h3 class="opportunity-title">Integration Service Partners</h3>
+                <div class="opportunity-items">
+                    <div class="opportunity-item">
+                        <div class="item-bullet"><i class="fas fa-check"></i></div>
+                        <span class="item-text">Companies like Reachware can offer integration-as-a-service</span>
+                    </div>
+                    <div class="opportunity-item">
+                        <div class="item-bullet"><i class="fas fa-check"></i></div>
+                        <span class="item-text">Creates new partnership opportunities</span>
+                    </div>
+                    <div class="opportunity-item">
+                        <div class="item-bullet"><i class="fas fa-check"></i></div>
+                        <span class="item-text">Expands market reach</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <footer class="footer">
+            <span class="footer-brand">FlyAkeed Open API</span>
+            <span class="page-indicator"></span>
+        </footer>
+    </div>
+</body>
+</html>

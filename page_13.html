@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Security & Data Protection</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            width: 1280px;
+            min-height: 850px;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: #FFFFFF;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        .slide {
+            width: 1280px;
+            min-height: 850px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%);
+        }
+        
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 64px;
+            border-bottom: 1px solid #F1F5F9;
+        }
+        
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .logo-img { height: 36px; width: auto; }
+        
+        .brand-name {
+            font-size: 16px;
+            font-weight: 700;
+            color: #3341C7;
+        }
+        
+        .page-indicator {
+            font-size: 13px;
+            font-weight: 500;
+            color: #94A3B8;
+        }
+        
+        .title-section {
+            padding: 32px 64px 20px;
+        }
+        
+        .page-title {
+            font-size: 42px;
+            font-weight: 800;
+            color: #1E293B;
+            letter-spacing: -0.03em;
+            margin-bottom: 8px;
+        }
+        
+        .page-subtitle {
+            font-size: 20px;
+            color: #3341C7;
+            font-weight: 600;
+        }
+        
+        .title-underline {
+            width: 80px;
+            height: 4px;
+            background: #3341C7;
+            border-radius: 2px;
+            margin-top: 12px;
+        }
+        
+        .content {
+            flex: 1;
+            padding: 0 64px 24px;
+            display: flex;
+            gap: 32px;
+        }
+        
+        .security-features {
+            flex: 1;
+        }
+        
+        .feature-card {
+            background: #FFFFFF;
+            border-radius: 14px;
+            padding: 20px;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+            margin-bottom: 12px;
+            display: flex;
+            gap: 16px;
+            align-items: flex-start;
+            border-left: 4px solid #3341C7;
+        }
+        
+        .feature-icon {
+            height: 40px;
+            width: auto;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            flex-shrink: 0;
+            background: rgba(51, 65, 199, 0.1);
+            color: #3341C7;
+        }
+        
+        .feature-content h4 {
+            font-size: 16px;
+            font-weight: 700;
+            color: #1E293B;
+            margin-bottom: 4px;
+        }
+        
+        .feature-content p {
+            font-size: 14px;
+            color: #64748B;
+        }
+        
+        .sovereignty-section {
+            width: 400px;
+        }
+        
+        .sovereignty-card {
+            background: linear-gradient(135deg, #3341C7 0%, #4B5AD9 100%);
+            border-radius: 20px;
+            padding: 32px;
+            color: #FFFFFF;
+            box-shadow: 0 16px 40px rgba(51, 65, 199, 0.3);
+            height: 100%;
+        }
+        
+        .sovereignty-icon {
+            width: 64px;
+            height: 64px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            margin-bottom: 24px;
+        }
+        
+        .sovereignty-title {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+        
+        .sovereignty-desc {
+            font-size: 15px;
+            opacity: 0.9;
+            line-height: 1.6;
+            margin-bottom: 24px;
+        }
+        
+        .sovereignty-benefits {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        
+        .sovereignty-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+        }
+        
+        .sovereignty-item i {
+            font-size: 14px;
+        }
+        
+        .sovereignty-item span {
+            font-size: 14px;
+        }
+        
+        .footer {
+            padding: 20px 64px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #F1F5F9;
+        }
+        
+        .footer-brand {
+            font-size: 13px;
+            font-weight: 500;
+            color: #94A3B8;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <header class="header">
+            <div class="brand">
+                <img src="FlyAkeed English Logo Dark Mode.png" alt="FlyAkeed" class="logo-img"/>
+                    
+                    
+                
+                
+            </div>
+            <span class="page-indicator">13 / 24</span>
+        </header>
+        
+        <div class="title-section">
+            <h1 class="page-title">Security & Data Protection</h1>
+            <p class="page-subtitle">Enterprise-Grade Security</p>
+            <div class="title-underline"></div>
+        </div>
+        
+        <div class="content">
+            <div class="security-features">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-key"></i></div>
+                    <div class="feature-content">
+                        <h4>Authentication</h4>
+                        <p>OAuth 2.0 / API Keys</p>
+                    </div>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-lock"></i></div>
+                    <div class="feature-content">
+                        <h4>Encryption</h4>
+                        <p>TLS/HTTPS for all communications</p>
+                    </div>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-tachometer-alt"></i></div>
+                    <div class="feature-content">
+                        <h4>Rate Limiting</h4>
+                        <p>Protection against abuse</p>
+                    </div>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-clipboard-list"></i></div>
+                    <div class="feature-content">
+                        <h4>Audit Logs</h4>
+                        <p>Complete activity tracking</p>
+                    </div>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-user-shield"></i></div>
+                    <div class="feature-content">
+                        <h4>Access Control</h4>
+                        <p>Role-based permissions</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="sovereignty-section">
+                <div class="sovereignty-card">
+                    <div class="sovereignty-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3 class="sovereignty-title">Data Sovereignty</h3>
+                    <p class="sovereignty-desc">Customers can export all their data from FlyAkeed at any time, ensuring:</p>
+                    
+                    <div class="sovereignty-benefits">
+                        <div class="sovereignty-item">
+                            <i class="fas fa-check"></i>
+                            <span>Complete data ownership</span>
+                        </div>
+                        <div class="sovereignty-item">
+                            <i class="fas fa-check"></i>
+                            <span>Custom reporting capabilities</span>
+                        </div>
+                        <div class="sovereignty-item">
+                            <i class="fas fa-check"></i>
+                            <span>Compliance with data regulations</span>
+                        </div>
+                        <div class="sovereignty-item">
+                            <i class="fas fa-check"></i>
+                            <span>No vendor lock-in concerns</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <footer class="footer">
+            <span class="footer-brand">FlyAkeed Open API</span>
+            <span class="page-indicator"></span>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Customer Self-Management</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            width: 1280px;
+            height: 850px;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: #FFFFFF;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        .slide {
+            width: 1280px;
+            height: 850px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%);
+        }
+        
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 48px;
+            border-bottom: 1px solid #F1F5F9;
+        }
+        
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .logo-img { height: 32px; width: auto; }
+        
+        .page-indicator {
+            font-size: 13px;
+            font-weight: 500;
+            color: #94A3B8;
+        }
+        
+        .title-section {
+            padding: 20px 48px 12px;
+        }
+        
+        .page-title {
+            font-size: 36px;
+            font-weight: 800;
+            color: #1E293B;
+            letter-spacing: -0.03em;
+            margin-bottom: 4px;
+        }
+        
+        .page-subtitle {
+            font-size: 16px;
+            color: #3341C7;
+            font-weight: 600;
+        }
+        
+        .title-underline {
+            width: 60px;
+            height: 3px;
+            background: #3341C7;
+            border-radius: 2px;
+            margin-top: 8px;
+        }
+        
+        .content {
+            flex: 1;
+            padding: 0 48px 12px;
+            display: flex;
+            gap: 24px;
+        }
+        
+        .capabilities-section {
+            flex: 1;
+        }
+        
+        .capability-card {
+            background: #FFFFFF;
+            border-radius: 12px;
+            padding: 14px 16px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+            margin-bottom: 10px;
+            display: flex;
+            gap: 12px;
+            align-items: center;
+            border-left: 3px solid #3341C7;
+        }
+        
+        .capability-icon {
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            flex-shrink: 0;
+            background: rgba(51, 65, 199, 0.1);
+            color: #3341C7;
+        }
+        
+        .capability-content h4 {
+            font-size: 15px;
+            font-weight: 700;
+            color: #1E293B;
+            margin-bottom: 2px;
+        }
+        
+        .capability-content p {
+            font-size: 13px;
+            color: #64748B;
+            line-height: 1.3;
+        }
+        
+        .benefits-section {
+            width: 360px;
+        }
+        
+        .benefits-card {
+            background: linear-gradient(135deg, #3341C7 0%, #4B5AD9 100%);
+            border-radius: 16px;
+            padding: 24px;
+            color: #FFFFFF;
+            height: 100%;
+            box-shadow: 0 12px 30px rgba(51, 65, 199, 0.3);
+        }
+        
+        .benefits-title {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .benefits-title i {
+            font-size: 20px;
+        }
+        
+        .benefit-item {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 14px;
+            align-items: flex-start;
+        }
+        
+        .benefit-icon {
+            width: 34px;
+            height: 34px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            flex-shrink: 0;
+        }
+        
+        .benefit-content h5 {
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 2px;
+        }
+        
+        .benefit-content p {
+            font-size: 12px;
+            opacity: 0.9;
+            line-height: 1.3;
+        }
+        
+        .footer {
+            padding: 14px 48px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #F1F5F9;
+        }
+        
+        .footer-brand {
+            font-size: 12px;
+            font-weight: 500;
+            color: #94A3B8;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <header class="header">
+            <div class="brand">
+                <img src="FlyAkeed English Logo Dark Mode.png" alt="FlyAkeed" class="logo-img"/>
+            </div>
+            <span class="page-indicator">10 / 24</span>
+        </header>
+        
+        <div class="title-section">
+            <h1 class="page-title">Customer Self-Management</h1>
+            <p class="page-subtitle">Full Account Control via API</p>
+            <div class="title-underline"></div>
+        </div>
+        
+        <div class="content">
+            <div class="capabilities-section">
+                <div class="capability-card">
+                    <div class="capability-icon"><i class="fas fa-users"></i></div>
+                    <div class="capability-content">
+                        <h4>Employee Management</h4>
+                        <p>Add, update, remove employees programmatically</p>
+                    </div>
+                </div>
+                
+                <div class="capability-card">
+                    <div class="capability-icon"><i class="fas fa-file-contract"></i></div>
+                    <div class="capability-content">
+                        <h4>Travel Policies</h4>
+                        <p>Set and modify travel policies via API</p>
+                    </div>
+                </div>
+                
+                <div class="capability-card">
+                    <div class="capability-icon"><i class="fas fa-plane-departure"></i></div>
+                    <div class="capability-content">
+                        <h4>Booking Management</h4>
+                        <p>Create and manage bookings through code</p>
+                    </div>
+                </div>
+                
+                <div class="capability-card">
+                    <div class="capability-icon"><i class="fas fa-download"></i></div>
+                    <div class="capability-content">
+                        <h4>Data Export</h4>
+                        <p>Pull all company data for custom reports</p>
+                    </div>
+                </div>
+                
+                <div class="capability-card">
+                    <div class="capability-icon"><i class="fas fa-cog"></i></div>
+                    <div class="capability-content">
+                        <h4>Settings</h4>
+                        <p>Configure all account preferences</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="benefits-section">
+                <div class="benefits-card">
+                    <h3 class="benefits-title"><i class="fas fa-star"></i> Benefits for Customers</h3>
+                    
+                    <div class="benefit-item">
+                        <div class="benefit-icon"><i class="fas fa-rocket"></i></div>
+                        <div class="benefit-content">
+                            <h5>Autonomy</h5>
+                            <p>No need to contact FlyAkeed for routine operations</p>
+                        </div>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <div class="benefit-icon"><i class="fas fa-bolt"></i></div>
+                        <div class="benefit-content">
+                            <h5>Speed</h5>
+                            <p>Instant changes without waiting for support</p>
+                        </div>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <div class="benefit-icon"><i class="fas fa-sync-alt"></i></div>
+                        <div class="benefit-content">
+                            <h5>Integration</h5>
+                            <p>Sync with internal HR/ERP systems</p>
+                        </div>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <div class="benefit-icon"><i class="fas fa-chart-line"></i></div>
+                        <div class="benefit-content">
+                            <h5>Reporting</h5>
+                            <p>Generate custom reports using their own data</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <footer class="footer">
+            <span class="footer-brand">FlyAkeed Open API</span>
+            <span class="page-indicator"></span>
+        </footer>
+    </div>
+</body>
+</html>

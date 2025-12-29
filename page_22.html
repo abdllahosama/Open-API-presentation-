@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Key Message</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            width: 1280px;
+            min-height: 850px;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: #FFFFFF;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        .slide {
+            width: 1280px;
+            min-height: 850px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            background: linear-gradient(135deg, #3341C7 0%, #4B5AD9 100%);
+        }
+        
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 64px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .logo-img { height: 36px; width: auto; }
+        
+        .brand-name {
+            font-size: 16px;
+            font-weight: 700;
+            color: #FFFFFF;
+        }
+        
+        .page-indicator {
+            font-size: 13px;
+            font-weight: 500;
+            color: rgba(255, 255, 255, 0.7);
+        }
+        
+        .content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 64px;
+            text-align: center;
+        }
+        
+        .message-icon {
+            width: 100px;
+            height: 100px;
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 44px;
+            color: #FFFFFF;
+            margin-bottom: 40px;
+        }
+        
+        .section-label {
+            font-size: 14px;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.7);
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            margin-bottom: 20px;
+        }
+        
+        .message-text {
+            font-size: 32px;
+            font-weight: 600;
+            color: #FFFFFF;
+            line-height: 1.5;
+            max-width: 1000px;
+        }
+        
+        .message-highlight {
+            color: #FF6B9D;
+            font-weight: 700;
+        }
+        
+        .benefits-row {
+            display: flex;
+            gap: 32px;
+            margin-top: 48px;
+        }
+        
+        .benefit-pill {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background: rgba(255, 255, 255, 0.15);
+            padding: 16px 28px;
+            border-radius: 40px;
+            color: #FFFFFF;
+        }
+        
+        .benefit-pill i {
+            font-size: 20px;
+            color: #FF6B9D;
+        }
+        
+        .benefit-pill span {
+            font-size: 16px;
+            font-weight: 600;
+        }
+        
+        .footer {
+            padding: 24px 64px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .footer-brand {
+            font-size: 13px;
+            font-weight: 500;
+            color: rgba(255, 255, 255, 0.5);
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <header class="header">
+            <div class="brand">
+                <img src="FlyAkeed English Logo Dark Mode.png" alt="FlyAkeed" class="logo-img"/>
+                    
+                    <rect x="15" y="55" width="45" height="20" fill="#FFFFFF"/>
+                
+                
+            </div>
+            <span class="page-indicator">22 / 24</span>
+        </header>
+        
+        <div class="content">
+            <div class="message-icon">
+                <i class="fas fa-quote-left"></i>
+            </div>
+            
+            <div class="section-label">Key Message</div>
+            
+            <p class="message-text">
+                <span class="message-highlight">FlyAkeed Open API</span> transforms how we work with our B2B customers — from <span class="message-highlight">manual, time-consuming integrations</span> to a <span class="message-highlight">self-service, scalable, and partner-friendly ecosystem</span> that benefits everyone.
+            </p>
+            
+            <div class="benefits-row">
+                <div class="benefit-pill">
+                    <i class="fas fa-bolt"></i>
+                    <span>Self-Service</span>
+                </div>
+                <div class="benefit-pill">
+                    <i class="fas fa-expand-arrows-alt"></i>
+                    <span>Scalable</span>
+                </div>
+                <div class="benefit-pill">
+                    <i class="fas fa-handshake"></i>
+                    <span>Partner-Friendly</span>
+                </div>
+            </div>
+        </div>
+        
+        <footer class="footer">
+            <span class="footer-brand">FlyAkeed Open API</span>
+            <span class="page-indicator"></span>
+        </footer>
+    </div>
+</body>
+</html>

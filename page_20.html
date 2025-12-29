@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Long-term Strategy</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            width: 1280px;
+            min-height: 850px;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: #FFFFFF;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        .slide {
+            width: 1280px;
+            min-height: 850px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%);
+        }
+        
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 64px;
+            border-bottom: 1px solid #F1F5F9;
+        }
+        
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .logo-img { height: 36px; width: auto; }
+        
+        .brand-name {
+            font-size: 16px;
+            font-weight: 700;
+            color: #3341C7;
+        }
+        
+        .page-indicator {
+            font-size: 13px;
+            font-weight: 500;
+            color: #94A3B8;
+        }
+        
+        .title-section {
+            padding: 32px 64px 20px;
+        }
+        
+        .page-title {
+            font-size: 42px;
+            font-weight: 800;
+            color: #1E293B;
+            letter-spacing: -0.03em;
+            margin-bottom: 8px;
+        }
+        
+        .title-underline {
+            width: 80px;
+            height: 4px;
+            background: #3341C7;
+            border-radius: 2px;
+        }
+        
+        .content {
+            flex: 1;
+            padding: 0 64px 24px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+        
+        .strategy-card {
+            background: #FFFFFF;
+            border-radius: 20px;
+            padding: 32px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .strategy-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 16px 40px rgba(51, 65, 199, 0.12);
+        }
+        
+        .strategy-number {
+            font-size: 56px;
+            font-weight: 800;
+            line-height: 1;
+            margin-bottom: 16px;
+        }
+        
+        .card-1 .strategy-number { color: #3341C7; }
+        .card-2 .strategy-number { color: #FF6B9D; }
+        .card-3 .strategy-number { color: #10B981; }
+        
+        .strategy-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+        
+        .card-1 .strategy-icon { background: rgba(51, 65, 199, 0.1); color: #3341C7; }
+        .card-2 .strategy-icon { background: rgba(255, 107, 157, 0.1); color: #FF6B9D; }
+        .card-3 .strategy-icon { background: rgba(16, 185, 129, 0.1); color: #10B981; }
+        
+        .strategy-title {
+            font-size: 22px;
+            font-weight: 700;
+            color: #1E293B;
+            margin-bottom: 20px;
+        }
+        
+        .strategy-items {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            flex: 1;
+        }
+        
+        .strategy-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px;
+            background: #F8FAFC;
+            border-radius: 10px;
+        }
+        
+        .item-bullet {
+            width: 24px;
+            height: 24px;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 11px;
+            flex-shrink: 0;
+        }
+        
+        .card-1 .item-bullet { background: rgba(51, 65, 199, 0.1); color: #3341C7; }
+        .card-2 .item-bullet { background: rgba(255, 107, 157, 0.1); color: #FF6B9D; }
+        .card-3 .item-bullet { background: rgba(16, 185, 129, 0.1); color: #10B981; }
+        
+        .item-text {
+            font-size: 14px;
+            color: #475569;
+            line-height: 1.4;
+        }
+        
+        .footer {
+            padding: 20px 64px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #F1F5F9;
+        }
+        
+        .footer-brand {
+            font-size: 13px;
+            font-weight: 500;
+            color: #94A3B8;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <header class="header">
+            <div class="brand">
+                <img src="FlyAkeed English Logo Dark Mode.png" alt="FlyAkeed" class="logo-img"/>
+                    
+                    
+                
+                
+            </div>
+            <span class="page-indicator">20 / 24</span>
+        </header>
+        
+        <div class="title-section">
+            <h1 class="page-title">Long-term Strategy</h1>
+            <div class="title-underline"></div>
+        </div>
+        
+        <div class="content">
+            <div class="strategy-card card-1">
+                <span class="strategy-number">1</span>
+                <div class="strategy-icon">
+                    <i class="fas fa-puzzle-piece"></i>
+                </div>
+                <h3 class="strategy-title">Expand Plugin Ecosystem</h3>
+                <div class="strategy-items">
+                    <div class="strategy-item">
+                        <div class="item-bullet"><i class="fas fa-check"></i></div>
+                        <span class="item-text">More ERP integrations</span>
+                    </div>
+                    <div class="strategy-item">
+                        <div class="item-bullet"><i class="fas fa-check"></i></div>
+                        <span class="item-text">HR system connectors</span>
+                    </div>
+                    <div class="strategy-item">
+                        <div class="item-bullet"><i class="fas fa-check"></i></div>
+                        <span class="item-text">Automation platform support</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="strategy-card card-2">
+                <span class="strategy-number">2</span>
+                <div class="strategy-icon">
+                    <i class="fas fa-handshake"></i>
+                </div>
+                <h3 class="strategy-title">Partner Program</h3>
+                <div class="strategy-items">
+                    <div class="strategy-item">
+                        <div class="item-bullet"><i class="fas fa-check"></i></div>
+                        <span class="item-text">Certified integration partners</span>
+                    </div>
+                    <div class="strategy-item">
+                        <div class="item-bullet"><i class="fas fa-check"></i></div>
+                        <span class="item-text">Revenue sharing model</span>
+                    </div>
+                    <div class="strategy-item">
+                        <div class="item-bullet"><i class="fas fa-check"></i></div>
+                        <span class="item-text">Training & certification</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="strategy-card card-3">
+                <span class="strategy-number">3</span>
+                <div class="strategy-icon">
+                    <i class="fas fa-desktop"></i>
+                </div>
+                <h3 class="strategy-title">Self-Service Portal</h3>
+                <div class="strategy-items">
+                    <div class="strategy-item">
+                        <div class="item-bullet"><i class="fas fa-check"></i></div>
+                        <span class="item-text">Customer dashboard for API management</span>
+                    </div>
+                    <div class="strategy-item">
+                        <div class="item-bullet"><i class="fas fa-check"></i></div>
+                        <span class="item-text">Usage analytics</span>
+                    </div>
+                    <div class="strategy-item">
+                        <div class="item-bullet"><i class="fas fa-check"></i></div>
+                        <span class="item-text">Subscription management</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <footer class="footer">
+            <span class="footer-brand">FlyAkeed Open API</span>
+            <span class="page-indicator"></span>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Thank You</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            width: 1280px;
+            min-height: 850px;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: #FFFFFF;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        .slide {
+            width: 1280px;
+            min-height: 850px;
+            position: relative;
+            overflow: hidden;
+            background: #FFFFFF;
+        }
+        
+        /* Geometric Paper Fold Background */
+        .geometric-paper {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            overflow: hidden;
+        }
+        
+        .fold-1 {
+            position: absolute;
+            top: -100px;
+            right: -200px;
+            width: 900px;
+            height: 600px;
+            background: linear-gradient(145deg, rgba(51, 65, 199, 0.04) 0%, rgba(51, 65, 199, 0.01) 100%);
+            transform: rotate(-15deg);
+        }
+        
+        .fold-2 {
+            position: absolute;
+            top: 200px;
+            right: -100px;
+            width: 700px;
+            height: 500px;
+            background: linear-gradient(165deg, rgba(255, 107, 157, 0.03) 0%, rgba(255, 107, 157, 0.01) 100%);
+            transform: rotate(-25deg);
+        }
+        
+        .content {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            z-index: 10;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 64px;
+        }
+        
+        .logo-large {
+            height: 100px;
+            width: auto;
+            margin-bottom: 40px;
+        }
+        
+        .thank-you {
+            font-size: 72px;
+            font-weight: 800;
+            color: #3341C7;
+            letter-spacing: -0.03em;
+            margin-bottom: 20px;
+        }
+        
+        .subtitle {
+            font-size: 24px;
+            font-weight: 600;
+            color: #64748B;
+            margin-bottom: 40px;
+        }
+        
+        .contact-row {
+            display: flex;
+            gap: 32px;
+            margin-bottom: 48px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 16px 28px;
+            background: #F8FAFC;
+            border-radius: 12px;
+        }
+        
+        .contact-item i {
+            font-size: 20px;
+            color: #3341C7;
+        }
+        
+        .contact-item span {
+            font-size: 16px;
+            font-weight: 600;
+            color: #475569;
+        }
+        
+        .api-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background: linear-gradient(135deg, #3341C7 0%, #4B5AD9 100%);
+            color: #FFFFFF;
+            padding: 18px 40px;
+            border-radius: 14px;
+            font-size: 18px;
+            font-weight: 600;
+            text-decoration: none;
+            box-shadow: 0 12px 32px rgba(51, 65, 199, 0.25);
+        }
+        
+        .divider {
+            width: 120px;
+            height: 4px;
+            background: linear-gradient(90deg, #3341C7, #FF6B9D);
+            border-radius: 2px;
+            margin: 48px 0 24px;
+        }
+        
+        .footer-text {
+            font-size: 15px;
+            color: #94A3B8;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <div class="geometric-paper">
+            <div class="fold-1"></div>
+            <div class="fold-2"></div>
+        </div>
+        
+        <div class="content">
+            <img src="FlyAkeed English Logo Dark Mode.png" alt="FlyAkeed" class="logo-large"/>
+            
+            <h1 class="thank-you">Thank You</h1>
+            <p class="subtitle">FlyAkeed Open API — Transforming B2B Travel Integration</p>
+            
+            <div class="contact-row">
+                <div class="contact-item">
+                    <i class="fas fa-globe"></i>
+                    <span>flyakeed.com</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-book"></i>
+                    <span>open-api.flyakeed.com/docs</span>
+                </div>
+            </div>
+            
+            <a href="https://open-api.flyakeed.com/docs" class="api-link" target="_blank">
+                <i class="fas fa-rocket"></i>
+                Get Started with the API
+            </a>
+            
+            <div class="divider"></div>
+            
+            <p class="footer-text">Questions? Let's discuss how we can accelerate your integration.</p>
+        </div>
+    </div>
+</body>
+</html>

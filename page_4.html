@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Core Objective 1 - Self-Service Integration</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            width: 1280px;
+            min-height: 850px;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: #FFFFFF;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        .slide {
+            width: 1280px;
+            min-height: 850px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%);
+        }
+        
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 64px;
+            border-bottom: 1px solid #F1F5F9;
+        }
+        
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .logo-img { height: 36px; width: auto; }
+        
+        .brand-name {
+            font-size: 16px;
+            font-weight: 700;
+            color: #3341C7;
+        }
+        
+        .page-indicator {
+            font-size: 13px;
+            font-weight: 500;
+            color: #94A3B8;
+        }
+        
+        .title-section {
+            padding: 32px 64px 20px;
+        }
+        
+        .section-label {
+            font-size: 14px;
+            font-weight: 600;
+            color: #3341C7;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 8px;
+        }
+        
+        .page-title {
+            font-size: 42px;
+            font-weight: 800;
+            color: #1E293B;
+            letter-spacing: -0.03em;
+            margin-bottom: 8px;
+        }
+        
+        .title-underline {
+            width: 80px;
+            height: 4px;
+            background: #3341C7;
+            border-radius: 2px;
+        }
+        
+        .content {
+            flex: 1;
+            padding: 0 64px 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 28px;
+        }
+        
+        .intro-text {
+            font-size: 20px;
+            color: #475569;
+            line-height: 1.6;
+            max-width: 900px;
+        }
+        
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+        
+        .benefit-card {
+            background: #FFFFFF;
+            border-radius: 20px;
+            padding: 32px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-top: 4px solid;
+        }
+        
+        .benefit-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 32px rgba(51, 65, 199, 0.12);
+        }
+        
+        .benefit-card.time { border-top-color: #3341C7; }
+        .benefit-card.cost { border-top-color: #10B981; }
+        .benefit-card.effort { border-top-color: #FF6B9D; }
+        
+        .benefit-icon {
+            width: 72px;
+            height: 72px;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            margin: 0 auto 24px;
+        }
+        
+        .time .benefit-icon { background: rgba(51, 65, 199, 0.1); color: #3341C7; }
+        .cost .benefit-icon { background: rgba(16, 185, 129, 0.1); color: #10B981; }
+        .effort .benefit-icon { background: rgba(255, 107, 157, 0.1); color: #FF6B9D; }
+        
+        .benefit-title {
+            font-size: 24px;
+            font-weight: 800;
+            color: #1E293B;
+            margin-bottom: 8px;
+        }
+        
+        .benefit-highlight {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+        
+        .time .benefit-highlight { color: #3341C7; }
+        .cost .benefit-highlight { color: #10B981; }
+        .effort .benefit-highlight { color: #FF6B9D; }
+        
+        .benefit-desc {
+            font-size: 15px;
+            color: #64748B;
+            line-height: 1.5;
+        }
+        
+        .timeline-visual {
+            background: linear-gradient(135deg, rgba(51, 65, 199, 0.04) 0%, rgba(255, 107, 157, 0.02) 100%);
+            border-radius: 16px;
+            padding: 32px 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 32px;
+            border: 1px solid rgba(51, 65, 199, 0.08);
+        }
+        
+        .timeline-point {
+            text-align: center;
+        }
+        
+        .point-value {
+            font-size: 42px;
+            font-weight: 800;
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+        
+        .point-before { color: #FF6B9D; }
+        .point-after { color: #3341C7; }
+        
+        .point-label {
+            font-size: 16px;
+            font-weight: 600;
+            color: #64748B;
+        }
+        
+        .timeline-arrow {
+            font-size: 48px;
+            color: #10B981;
+        }
+        
+        .footer {
+            padding: 20px 64px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #F1F5F9;
+        }
+        
+        .footer-brand {
+            font-size: 13px;
+            font-weight: 500;
+            color: #94A3B8;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <header class="header">
+            <div class="brand">
+                <img src="FlyAkeed English Logo Dark Mode.png" alt="FlyAkeed" class="logo-img"/>
+                    
+                    
+                
+                
+            </div>
+            <span class="page-indicator">04 / 24</span>
+        </header>
+        
+        <div class="title-section">
+            <div class="section-label">Core Objectives</div>
+            <h1 class="page-title">1. Self-Service Integration</h1>
+            <div class="title-underline"></div>
+        </div>
+        
+        <div class="content">
+            <p class="intro-text">Customers can now perform their own integration without waiting for our development team. This dramatically reduces:</p>
+            
+            <div class="benefits-grid">
+                <div class="benefit-card time">
+                    <div class="benefit-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 class="benefit-title">Time</h3>
+                    <p class="benefit-highlight">From weeks → 2 days only</p>
+                    <p class="benefit-desc">Dramatically faster onboarding process</p>
+                </div>
+                
+                <div class="benefit-card cost">
+                    <div class="benefit-icon">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <h3 class="benefit-title">Cost</h3>
+                    <p class="benefit-highlight">Significant Reduction</p>
+                    <p class="benefit-desc">Lower onboarding expenses for everyone</p>
+                </div>
+                
+                <div class="benefit-card effort">
+                    <div class="benefit-icon">
+                        <i class="fas fa-sync-alt"></i>
+                    </div>
+                    <h3 class="benefit-title">Back-and-forth</h3>
+                    <p class="benefit-highlight">Eliminated</p>
+                    <p class="benefit-desc">No more repeated integration issues</p>
+                </div>
+            </div>
+            
+            <div class="timeline-visual">
+                <div class="timeline-point">
+                    <div class="point-value point-before">Weeks</div>
+                    <div class="point-label">Before</div>
+                </div>
+                <div class="timeline-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+                <div class="timeline-point">
+                    <div class="point-value point-after">2 Days</div>
+                    <div class="point-label">After</div>
+                </div>
+            </div>
+        </div>
+        
+        <footer class="footer">
+            <span class="footer-brand">FlyAkeed Open API</span>
+            <span class="page-indicator"></span>
+        </footer>
+    </div>
+</body>
+</html>

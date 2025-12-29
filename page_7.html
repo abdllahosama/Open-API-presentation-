@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Third-Party System Integrations</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            width: 1280px;
+            min-height: 850px;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: #FFFFFF;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        .slide {
+            width: 1280px;
+            min-height: 850px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%);
+        }
+        
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 64px;
+            border-bottom: 1px solid #F1F5F9;
+        }
+        
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .logo-img { height: 36px; width: auto; }
+        
+        .brand-name {
+            font-size: 16px;
+            font-weight: 700;
+            color: #3341C7;
+        }
+        
+        .page-indicator {
+            font-size: 13px;
+            font-weight: 500;
+            color: #94A3B8;
+        }
+        
+        .title-section {
+            padding: 32px 64px 20px;
+        }
+        
+        .page-title {
+            font-size: 42px;
+            font-weight: 800;
+            color: #1E293B;
+            letter-spacing: -0.03em;
+            margin-bottom: 8px;
+        }
+        
+        .page-subtitle {
+            font-size: 20px;
+            color: #3341C7;
+            font-weight: 600;
+        }
+        
+        .title-underline {
+            width: 80px;
+            height: 4px;
+            background: #3341C7;
+            border-radius: 2px;
+            margin-top: 12px;
+        }
+        
+        .content {
+            flex: 1;
+            padding: 0 64px 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+        
+        .integrations-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+        
+        .integration-card {
+            background: #FFFFFF;
+            border-radius: 16px;
+            padding: 28px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+            display: flex;
+            gap: 20px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-left: 4px solid;
+        }
+        
+        .integration-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 32px rgba(51, 65, 199, 0.1);
+        }
+        
+        .integration-card.odoo { border-left-color: #714B67; }
+        .integration-card.oracle { border-left-color: #F80000; }
+        .integration-card.jisr { border-left-color: #00BFA5; }
+        .integration-card.automation { border-left-color: #3341C7; }
+        
+        .integration-icon {
+            width: 64px;
+            height: 64px;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            flex-shrink: 0;
+        }
+        
+        .odoo .integration-icon { background: rgba(113, 75, 103, 0.1); color: #714B67; }
+        .oracle .integration-icon { background: rgba(248, 0, 0, 0.1); color: #F80000; }
+        .jisr .integration-icon { background: rgba(0, 191, 165, 0.1); color: #00BFA5; }
+        .automation .integration-icon { background: rgba(51, 65, 199, 0.1); color: #3341C7; }
+        
+        .integration-content {
+            flex: 1;
+        }
+        
+        .integration-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 8px;
+        }
+        
+        .integration-name {
+            font-size: 20px;
+            font-weight: 700;
+            color: #1E293B;
+        }
+        
+        .integration-type {
+            font-size: 12px;
+            font-weight: 600;
+            padding: 4px 10px;
+            border-radius: 20px;
+            background: rgba(51, 65, 199, 0.1);
+            color: #3341C7;
+        }
+        
+        .integration-benefit {
+            font-size: 15px;
+            color: #64748B;
+            line-height: 1.5;
+        }
+        
+        .benefit-highlight {
+            color: #1E293B;
+            font-weight: 600;
+        }
+        
+        .footer {
+            padding: 20px 64px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #F1F5F9;
+        }
+        
+        .footer-brand {
+            font-size: 13px;
+            font-weight: 500;
+            color: #94A3B8;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <header class="header">
+            <div class="brand">
+                <img src="FlyAkeed English Logo Dark Mode.png" alt="FlyAkeed" class="logo-img"/>
+                    
+                    
+                
+                
+            </div>
+            <span class="page-indicator">07 / 24</span>
+        </header>
+        
+        <div class="title-section">
+            <h1 class="page-title">Third-Party System Integrations</h1>
+            <p class="page-subtitle">Enabling Powerful Partnerships</p>
+            <div class="title-underline"></div>
+        </div>
+        
+        <div class="content">
+            <div class="integrations-grid">
+                <div class="integration-card odoo">
+                    <div class="integration-icon">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <div class="integration-content">
+                        <div class="integration-header">
+                            <span class="integration-name">Odoo</span>
+                            <span class="integration-type">Custom Plugin</span>
+                        </div>
+                        <p class="integration-benefit">Any Odoo user can <span class="benefit-highlight">install our plugin and connect directly</span> to FlyAkeed</p>
+                    </div>
+                </div>
+                
+                <div class="integration-card oracle">
+                    <div class="integration-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <div class="integration-content">
+                        <div class="integration-header">
+                            <span class="integration-name">Oracle</span>
+                            <span class="integration-type">Middleware</span>
+                        </div>
+                        <p class="integration-benefit">Oracle-based systems connect <span class="benefit-highlight">seamlessly without any effort</span></p>
+                    </div>
+                </div>
+                
+                <div class="integration-card jisr">
+                    <div class="integration-icon">
+                        <i class="fas fa-users-cog"></i>
+                    </div>
+                    <div class="integration-content">
+                        <div class="integration-header">
+                            <span class="integration-name">Jisr</span>
+                            <span class="integration-type">Extension</span>
+                        </div>
+                        <p class="integration-benefit">Install our extension inside Jisr → <span class="benefit-highlight">Direct FlyAkeed subscription</span></p>
+                    </div>
+                </div>
+                
+                <div class="integration-card automation">
+                    <div class="integration-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <div class="integration-content">
+                        <div class="integration-header">
+                            <span class="integration-name">Automation Tools</span>
+                            <span class="integration-type">API Connectors</span>
+                        </div>
+                        <p class="integration-benefit">Integration with <span class="benefit-highlight">modern automation platforms</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <footer class="footer">
+            <span class="footer-brand">FlyAkeed Open API</span>
+            <span class="page-indicator"></span>
+        </footer>
+    </div>
+</body>
+</html>

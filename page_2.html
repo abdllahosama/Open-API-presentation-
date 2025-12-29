@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Executive Summary - What We Built</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            width: 1280px;
+            min-height: 850px;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: #FFFFFF;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        .slide {
+            width: 1280px;
+            min-height: 850px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%);
+        }
+        
+        .slide::before {
+            content: '';
+            position: absolute;
+            top: -200px;
+            right: -200px;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(51, 65, 199, 0.03) 0%, transparent 70%);
+            pointer-events: none;
+        }
+        
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 64px;
+            border-bottom: 1px solid #F1F5F9;
+        }
+        
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .logo-img { height: 36px; width: auto; }
+        
+        .page-indicator {
+            font-size: 13px;
+            font-weight: 500;
+            color: #94A3B8;
+        }
+        
+        .title-section {
+            padding: 40px 64px 24px;
+        }
+        
+        .section-label {
+            font-size: 14px;
+            font-weight: 600;
+            color: #3341C7;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 8px;
+        }
+        
+        .page-title {
+            font-size: 42px;
+            font-weight: 800;
+            color: #1E293B;
+            letter-spacing: -0.03em;
+            margin-bottom: 8px;
+        }
+        
+        .title-underline {
+            width: 80px;
+            height: 4px;
+            background: #3341C7;
+            border-radius: 2px;
+        }
+        
+        .content {
+            flex: 1;
+            padding: 0 64px 24px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        
+        .main-message {
+            background: linear-gradient(135deg, rgba(51, 65, 199, 0.04) 0%, rgba(255, 107, 157, 0.02) 100%);
+            border-radius: 20px;
+            padding: 48px;
+            border-left: 5px solid #3341C7;
+            margin-bottom: 40px;
+        }
+        
+        .main-text {
+            font-size: 28px;
+            font-weight: 600;
+            color: #1E293B;
+            line-height: 1.5;
+        }
+        
+        .highlight {
+            color: #3341C7;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+        
+        .feature-card {
+            background: #FFFFFF;
+            border-radius: 16px;
+            padding: 28px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-align: center;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 32px rgba(51, 65, 199, 0.12);
+        }
+        
+        .feature-icon {
+            width: 64px;
+            height: 64px;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            margin: 0 auto 20px;
+        }
+        
+        .icon-1 { background: rgba(51, 65, 199, 0.1); color: #3341C7; }
+        .icon-2 { background: rgba(255, 107, 157, 0.1); color: #FF6B9D; }
+        .icon-3 { background: rgba(16, 185, 129, 0.1); color: #10B981; }
+        
+        .feature-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: #1E293B;
+            margin-bottom: 8px;
+        }
+        
+        .feature-desc {
+            font-size: 14px;
+            color: #64748B;
+            line-height: 1.5;
+        }
+        
+        .footer {
+            padding: 20px 64px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #F1F5F9;
+        }
+        
+        .footer-brand {
+            font-size: 13px;
+            font-weight: 500;
+            color: #94A3B8;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <header class="header">
+            <div class="brand">
+                <img src="FlyAkeed English Logo Dark Mode.png" alt="FlyAkeed" class="logo-img"/>
+            </div>
+            <span class="page-indicator">02 / 24</span>
+        </header>
+        
+        <div class="title-section">
+            <div class="section-label">Executive Summary</div>
+            <h1 class="page-title">What We Built</h1>
+            <div class="title-underline"></div>
+        </div>
+        
+        <div class="content">
+            <div class="main-message">
+                <p class="main-text">
+                    <span class="highlight">FlyAkeed Open API</span> is a complete, production-ready integration platform that enables our B2B customers to <span class="highlight">seamlessly connect their systems</span> with FlyAkeed's travel management services.
+                </p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon icon-1">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3 class="feature-title">Production-Ready</h3>
+                    <p class="feature-desc">Complete, tested, and ready for customer use right now</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon icon-2">
+                        <i class="fas fa-plug"></i>
+                    </div>
+                    <h3 class="feature-title">Seamless Integration</h3>
+                    <p class="feature-desc">Connect any system with FlyAkeed's travel services</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon icon-3">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="feature-title">B2B Focused</h3>
+                    <p class="feature-desc">Built specifically for business customer needs</p>
+                </div>
+            </div>
+        </div>
+        
+        <footer class="footer">
+            <span class="footer-brand">FlyAkeed Open API</span>
+            <span class="page-indicator"></span>
+        </footer>
+    </div>
+</body>
+</html>
